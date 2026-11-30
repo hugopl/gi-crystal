@@ -6,7 +6,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Changes that change the generated API have a ⚠️.
 
-## [Unreleased]
+## [0.26.1] 2026-11-30
 ### Fixed
 - GIO async methods could crash when the garbage collector ran before the operation finished, the
   callback was only referenced by C code and could be collected.
